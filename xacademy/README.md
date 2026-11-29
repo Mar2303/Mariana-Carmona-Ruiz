@@ -1,7 +1,7 @@
 
 # XAcademy QA Training Projects
 
-Test documentation created during the XAcademy QA training program. Each project has its own folder with the test cases (PDF) and a link to the original Google Sheet.
+Test documentation created during the XAcademy QA training program. Each project links to the original Google Sheet.
 
 ## Projects
 
